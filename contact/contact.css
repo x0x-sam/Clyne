@@ -1,0 +1,176 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+    /* border: 1px solid red; */
+}
+img{
+    width: 100%;
+}
+form{
+    all: unset;
+    border:none;
+    outline: none;
+}
+
+/* button{
+    all:unset;
+} */
+body{
+    background-color:#114400;
+    width: 100%;
+    height:100vh;
+    overflow-x: hidden;
+    padding: 24px 96px 0 96px; 
+}
+/* a{
+    all:unset;
+} */
+a.contact{
+    color:#ECCD85;
+}
+.logo{
+    font-size:24px;
+    color:#ECCD85;
+    font-family:"archivo", sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    width: 100%;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 16px;
+  font-family: "archivo", sans-serif;
+  font-weight:200;
+  color:#ffffff;
+}
+
+.contact:focus{
+    color:#cdae68;
+    /* font-weight:700; */
+}
+.contact:hover{
+    color:#cdae68;
+    /* font-weight:700; */
+}
+/* .contact:active{
+    color:#ECCD85;
+     font-weight:700; 
+} */
+a.register-button{
+    text-decoration: none;
+}
+.register-button{
+    width:40;
+    height:24px;
+    padding: 20px 20px;
+    background-color:#ECCD85;
+    border-radius: 16px;
+    font-size: 16px;
+    text-align: center;
+    font-weight: 500;
+    color:#114400;
+    font-family: "archivo", sans-serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-details{
+   /* display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center; 
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 24px;*/
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+
+}
+
+.upper-text{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 24px;
+    padding-top: 88px;
+}
+
+.upper-text h1{
+    font-size: 48px;
+    font-family: "archivo", sans-serif;
+    color:#ECCD85;
+    font-weight: 600;
+
+}
+.upper-text p{
+    font-size: 24px;
+    font-family:"archivo", sans-serif;
+    color:white;
+}
+/*.formarea{
+    display:flex;
+    flex-direction: column;
+    gap:24px;
+
+}*/
+form{
+    display:flex;
+    flex-direction: column;
+    gap:0px;
+    align-items: center;
+
+}
+form .email{
+    border-radius:8px;
+    width:560px;
+    padding: 10px 20px;
+    margin:4px;
+
+}
+
+.textarea{
+    border-radius:8px;
+    height:100px;
+    width:560px;
+    padding: 10px 20px 0 20px;
+}
+textarea{
+    font-family: "archivo", sans-serif;
+}
+
+button{
+    background-color: #ECCD85;
+    color:#114400;
+    padding: 10px 20px;
+    border-radius:8px;
+    font-family: "archivo", sans-serif;
+    font-size:16px;
+    font-weight: 600;
+    margin-top: 24px;
+}
+
+.formarea{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+}

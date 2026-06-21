@@ -1,0 +1,117 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+}
+
+img{
+    width: 100%;
+}
+body{
+    background-color:#114400;
+    width: 100%;
+    height:100vh;
+    overflow-x: hidden;
+}
+
+/* a{
+    all:unset;
+} */
+
+.logo{
+    font-size:24px;
+    color:#ECCD85;
+    font-family: "archivo", sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    width: 100%;
+    padding: 24px 96px 0 96px; 
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 16px;
+  font-family: "archivo", sans-serif;
+  font-weight:200;
+  color:#ffffff;
+}
+a.about{
+    color:#ECCD85;
+}
+
+.about:focus{
+    color:#cdae68;
+    /* font-weight:700; */
+}
+.about:hover{
+    color:#cdae68;
+    /* font-weight:700; */
+}
+.about:active{
+    color:#cdae68;
+    /* background-color: #082100; */
+}
+
+a.register-button{
+
+    text-decoration: none;
+}
+.register-button{
+    width:40;
+    height:24px;
+    padding: 20px 20px;
+    background-color:#ECCD85;
+    border-radius: 16px;
+    font-size: 16px;
+    font-family: "archivo", sans-serif;
+    text-align: center;
+    font-weight: 500;
+    color:#114400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.upper-text{
+    display:flex;
+    justify-content: space-between;
+    flex-direction: row;
+    white-space: nowrap;
+    padding-top: 88px;
+    align-items: center;
+    padding: 88px 96px 0 96px; 
+}
+
+.about-us{
+    font-size:48px;
+    color: #ECCD85;
+    font-family: "archivo", sans-serif;
+}
+
+.paragraph-1{
+    font-size: 24px;
+    color:white;
+    font-family: "archivo", sans-serif;
+    font-weight: 200;
+}
+
+.art-image{
+    padding-top: 88px;
+    width:100%;
+    height:510px;
+    object-fit: cover;
+}
